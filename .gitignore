@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+mobilewright-report/
+blob-report/
+
+# Local environment and app binaries
+.env
+apps/*.apk
+apps/*.ipa
+apps/*.app

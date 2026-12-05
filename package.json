@@ -1,0 +1,41 @@
+{
+  "name": "mobilewright-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter template for Mobilewright mobile automation (Android + iOS, TypeScript, Page Object Model)",
+  "scripts": {
+    "test": "mobilewright test",
+    "test:android:emulator": "mobilewright test --project=android-emulator",
+    "test:android:real": "mobilewright test --project=android-real",
+    "test:ios:simulator": "mobilewright test --project=ios-simulator",
+    "test:ios:real": "mobilewright test --project=ios-real",
+    "test:smoke": "mobilewright test --grep @smoke",
+    "test:regression": "mobilewright test --grep @regression",
+    "test:android:emulator:smoke": "mobilewright test --project=android-emulator --grep @smoke",
+    "test:android:real:smoke": "mobilewright test --project=android-real --grep @smoke",
+    "test:ios:simulator:smoke": "mobilewright test --project=ios-simulator --grep @smoke",
+    "test:ios:real:smoke": "mobilewright test --project=ios-real --grep @smoke",
+    "test:android:emulator:regression": "mobilewright test --project=android-emulator --grep @regression",
+    "test:android:real:regression": "mobilewright test --project=android-real --grep @regression",
+    "test:ios:simulator:regression": "mobilewright test --project=ios-simulator --grep @regression",
+    "test:ios:real:regression": "mobilewright test --project=ios-real --grep @regression",
+    "test:list": "mobilewright test --list",
+    "test:flaky-check": "mobilewright test --repeat-each=5 --fail-on-flaky-tests",
+    "report": "mobilewright show-report",
+    "devices": "mobilewright devices",
+    "doctor": "mobilewright doctor",
+    "inspect": "mobilewright inspect",
+    "codegen": "mobilewright codegen",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@mobilewright/test": "^1.0.0",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "mobilewright": "^1.0.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
